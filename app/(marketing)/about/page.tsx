@@ -1,0 +1,1 @@
+export default function AboutPage() { return <div className="mx-auto max-w-5xl p-8"><h1 className="text-3xl font-bold">About</h1><p className="mt-4 text-slate-300">Accounting Coding Lab helps AP professionals modernize operations with practical coding skills mapped directly to daily workflows.</p></div>; }
